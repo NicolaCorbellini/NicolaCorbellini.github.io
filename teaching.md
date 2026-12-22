@@ -8,7 +8,7 @@ permalink: /teaching/
 **Spring 2027**<br> 
 *Applying Monetary Theory and Monetary History* - <a href="/assets/422 S2027 Syllabus.pdf?v=1" target="_blank">Syllabus</a> <br>
 *Environmental Economics* - <a href="/assets/428 S2027 Syllabus.pdf?v=1" target="_blank">Syllabus</a> <br>
-*Applying Monetary Theory and Monetary History* - <a href="/assets/452 S2027 Syllabus.pdf?v=1" target="_blank">Syllabus</a> <br>
+*Economics of the Financial Crisis* - <a href="/assets/452 S2027 Syllabus.pdf?v=1" target="_blank">Syllabus</a> <br>
 
 **Previous Semesters**<br>
 *Environmental Economics* - Fall 2026<br>
